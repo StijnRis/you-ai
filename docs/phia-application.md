@@ -206,17 +206,27 @@ receiving their individual data.
 
 ### Team overview (max 250 words)
 
-**[FILL IN]** YouAI was started by Stijn Risseeuw out of frustration with
-tracking apps: he tracked his own data for a long time and none of the apps
-could tell him why he felt the way he did. He designed and built the
-product end to end: a cross-platform app, the data pipeline and statistics, the
-AI integration and a small cloud relay, with automated tests and continuous
-integration from the start. **[FILL IN: background, education, relevant
-experience, LinkedIn URL. Add co-founders or advisors if there are any.]**
+YouAI is built by three master's students who know each other from university:
+Stijn Risseeuw (**[FILL IN: programme, university, LinkedIn URL]**),
+**[FILL IN: name 2, programme, LinkedIn URL]** and **[FILL IN: name 3,
+programme, LinkedIn URL]**. All three of us study data science, AI or computer
+science (**[confirm]**) and are high-performing students.
 
-The project began at a hackathon and has been developed since September 2026.
-The team is currently one person; the plan is to complete it with domain
-expertise in health and behaviour change through the programme and its network.
+We have a lot of hands-on experience building products at hackathons and have
+won or placed at several (**[FILL IN: event names, years, results]**). That is
+how YouAI started: as a hackathon project that we kept developing since
+September 2026. Stijn started it out of frustration with tracking apps: he
+tracked his own data for a long time and none of the apps could tell him why he
+felt the way he did.
+
+All three of us can build across the stack, and one of us leads product and
+priorities (**[FILL IN who and the split of roles]**). Together we have produced a
+working prototype for Android, iOS and the web, with a data pipeline, statistics,
+AI integration and a small cloud relay, backed by automated tests and
+continuous integration.
+
+We work on YouAI next to our studies. The programme would help us decide how to
+take it further, and to add the health and business expertise we do not have yet.
 
 ### Core competencies (max 250 words, bullets)
 
@@ -231,13 +241,13 @@ Secured:
 - Quality discipline: automated unit, integration and end-to-end tests run in CI.
 
 Missing:
-- Health and behaviour-change expertise (clinical or coaching credibility).
+- Health and behaviour-change expertise (clinical or coaching credibility): our master's programmes are in data, AI and computer science, not health.
 - Regulatory knowledge: GDPR for health data and where wellness ends and
   medical-device rules begin.
 - Business and go-to-market experience, sales and partnerships.
 - Design and user research, since the product has not been tested with
   outside users yet.
-- A co-founder or first hire to share the load. **[FILL IN if different]**
+- Time: all three of us work on this next to our studies, so capacity is limited until we decide to commit more.
 
 ## 04 Market
 
@@ -374,7 +384,7 @@ do not lose their history.
    a fix is a mapping, not an app release.
 7. **AI cost and provider dependence.** Mitigation: bring-your-own-key today,
    usage-based premium tier, ability to switch provider.
-8. **Single founder.** Mitigation: find a co-founder or advisor with a health
+8. **Limited capacity and expertise.** We are three students working next to our studies, with no health background. Mitigation: agree weekly hours, and find an advisor with a health
    background through the programme.
 
 ## 05 Financials (Rough Diamond)
