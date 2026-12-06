@@ -14,7 +14,7 @@ source of truth; this file keeps the drafts and the facts behind them.
 
 | Fact | Status |
 | --- | --- |
-| Started at a hackathon (first commit 25 Sep 2026) | true |
+| Started at Accel AI Innovate hackathon, Amsterdam, 23 Sep 2026 with Philip and Pelayo (first commit 25 Sep 2026) | true, per Stijn's CV file |
 | Working prototype: Expo app (Android, iOS, web), on-device SQLite | true, see README |
 | Sources: file exports (CSV/JSON/XML/ZIP, Google Fit, Samsung Health, Apple Health), live weather, GitHub, Google Calendar, Spotify, daily mood check-in | true |
 | Correlation with lags, self-experiments, plain-language chat | true |
@@ -206,48 +206,53 @@ receiving their individual data.
 
 ### Team overview (max 250 words)
 
-YouAI is built by three master's students who know each other from university:
-Stijn Risseeuw (**[FILL IN: programme, university, LinkedIn URL]**),
-**[FILL IN: name 2, programme, LinkedIn URL]** and **[FILL IN: name 3,
-programme, LinkedIn URL]**. All three of us study data science, AI or computer
-science (**[confirm]**) and are high-performing students.
+YouAI is built by three master's students who also do hackathons together:
 
-We have a lot of hands-on experience building products at hackathons and have
-won or placed at several (**[FILL IN: event names, years, results]**). That is
-how YouAI started: as a hackathon project that we kept developing since
-September 2026. Stijn started it out of frustration with tracking apps: he
-tracked his own data for a long time and none of the apps could tell him why he
-felt the way he did.
+- **Stijn Risseeuw**, leads the team and product. Master's Computer Science at
+  TU Delft (cum laude bachelor's, top 2% of cohort), teaching assistant and
+  research assistant, and software engineer who shipped a cloud product for a
+  company. https://linkedin.com/in/stijn-risseeuw
+- **Philip Lekkerkerker**, data. Strong in data science and machine learning.
+  **[FILL IN programme, LinkedIn URL]**
+- **Pelayo Fernandez**, the human side: how people use the product and what
+  makes it useful to them. **[FILL IN programme, LinkedIn URL]**
 
-All three of us can build across the stack, and one of us leads product and
-priorities (**[FILL IN who and the split of roles]**). Together we have produced a
-working prototype for Android, iOS and the web, with a data pipeline, statistics,
-AI integration and a small cloud relay, backed by automated tests and
-continuous integration.
+YouAI started at the Accel AI Innovate hackathon in Amsterdam in September
+2026 (182 participants), where we built the first version and kept developing it
+afterwards. Together and in pairs we have a track record in competitions:
+2nd place at the Aiso x Prosus hackathon (out of 12 teams), 2nd place at the
+ProRail Data Challenge (out of 9 finalist teams, built an anomaly early-warning
+system on 500M+ sensor rows), 3rd place at the bunq hackathon (a calendar-linked
+banking app), and 2nd place at CrowdApply (out of 6).
+**[Confirm which of these Philip and Pelayo were part of.]**
 
-We work on YouAI next to our studies. The programme would help us decide how to
-take it further, and to add the health and business expertise we do not have yet.
+We build full products fast and know the data side well. We work on YouAI next
+to our studies.
 
 ### Core competencies (max 250 words, bullets)
 
 Secured:
-- Full-stack product engineering: mobile, web, data and backend, shipped as one
-  working prototype.
-- Data engineering and statistics: import pipeline, lagged correlation,
-  experiment evaluation.
-- Applied AI: tool-using assistant, model-written conversions that are stored
-  as inspectable data.
-- Privacy-by-design architecture (local-first, stateless relay).
-- Quality discipline: automated unit, integration and end-to-end tests run in CI.
+- **Leadership and product:** Stijn leads, with experience mentoring and
+  teaching, running client meetings and shipping a production system.
+- **Data and machine learning:** Philip, plus Stijn's coursework in machine
+  learning, statistical learning and data mining. Anomaly detection and
+  explainable models built in competitions.
+- **Human side:** Pelayo focuses on how people experience the product, which
+  matters for a product that asks people to change habits.
+- **Full-stack engineering:** mobile, web, data pipeline and cloud relay in one
+  working prototype, with automated tests and CI.
+- **Privacy and security:** Stijn's master's includes security, cryptography
+  and privacy-enhancing technologies, and we compete in security (CTF) events.
+- **Speed of execution:** many hackathon builds, from idea to demo in a day.
 
 Missing:
-- Health and behaviour-change expertise (clinical or coaching credibility): our master's programmes are in data, AI and computer science, not health.
+- Health and behaviour-change expertise (clinical or coaching credibility): our
+  master's programmes are in data, AI and computer science, not health.
 - Regulatory knowledge: GDPR for health data and where wellness ends and
   medical-device rules begin.
 - Business and go-to-market experience, sales and partnerships.
-- Design and user research, since the product has not been tested with
-  outside users yet.
-- Time: all three of us work on this next to our studies, so capacity is limited until we decide to commit more.
+- Formal user research: the product has not been tested with outside users yet.
+- Time: all three work on this next to our studies.
 
 ## 04 Market
 
@@ -431,5 +436,6 @@ biggest gap in the team today.
 
 ### Prior participation
 
-**[FILL IN]** Started at a hackathon. No other competitions, incubators or
-accelerators known; confirm.
+Started at the Accel AI Innovate hackathon (Amsterdam, September 2026). We have
+entered other hackathons and data challenges, but no incubator or accelerator.
+**[Confirm.]**
