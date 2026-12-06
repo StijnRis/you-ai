@@ -206,16 +206,16 @@ receiving their individual data.
 
 ### Team overview (max 250 words)
 
-YouAI is built by three master's students who also do hackathons together:
+YouAI is built by three classmates who did the same bachelor's and now do the same master's in Computer Science at TU Delft, and who compete in hackathons together:
 
 - **Stijn Risseeuw**, leads the team and product. Master's Computer Science at
   TU Delft (cum laude bachelor's, top 2% of cohort), teaching assistant and
   research assistant, and software engineer who shipped a cloud product for a
   company. https://linkedin.com/in/stijn-risseeuw
 - **Philip Lekkerkerker**, data. Strong in data science and machine learning.
-  **[FILL IN programme, LinkedIn URL]**
+  Master's Computer Science at TU Delft. **[FILL IN LinkedIn URL]**
 - **Pelayo Fernández**, the human side: how people use the product and what
-  makes it useful to them. **[FILL IN programme, LinkedIn URL]**
+  makes it useful to them. Master's Computer Science at TU Delft. **[FILL IN LinkedIn URL]**
 
 YouAI started at the Accel AI Innovate hackathon in Amsterdam in September
 2026 (182 participants), where we built the first version and kept developing it

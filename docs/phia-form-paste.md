@@ -75,11 +75,11 @@ Partnerships can also scale distribution: an organisation (insurer, employer, ca
 
 
 --- Team overview (max 250 words) ---
-YouAI is built by three master's students who also do hackathons together:
+YouAI is built by three classmates who did the same bachelor's and now do the same master's in Computer Science at TU Delft, and who compete in hackathons together:
 
 - Stijn Risseeuw, leads the team and product. Master's Computer Science at TU Delft (cum laude bachelor's, top 2% of cohort), teaching assistant and research assistant, and software engineer who shipped a cloud product for a company. https://linkedin.com/in/stijn-risseeuw
-- Philip Lekkerkerker, data. Strong in data science and machine learning. [FILL IN programme, LinkedIn URL]
-- Pelayo Fernández, the human side: how people use the product and what makes it useful to them. [FILL IN programme, LinkedIn URL]
+- Philip Lekkerkerker, data. Strong in data science and machine learning. Master's Computer Science at TU Delft. [FILL IN LinkedIn URL]
+- Pelayo Fernández, the human side: how people use the product and what makes it useful to them. Master's Computer Science at TU Delft. [FILL IN LinkedIn URL]
 
 YouAI started at the Accel AI Innovate hackathon in Amsterdam in September 2026 (182 participants), where we built the first version and kept developing it afterwards. Together and in pairs we have a track record in competitions: 2nd place at the Aiso x Prosus hackathon (out of 12 teams), 2nd place at the ProRail Data Challenge (out of 9 finalist teams, built an anomaly early-warning system on 500M+ sensor rows), 3rd place at the bunq hackathon (a calendar-linked banking app), and 2nd place at CrowdApply (out of 6). [Confirm which of these Philip and Pelayo were part of.]
 
