@@ -214,7 +214,7 @@ YouAI is built by three master's students who also do hackathons together:
   company. https://linkedin.com/in/stijn-risseeuw
 - **Philip Lekkerkerker**, data. Strong in data science and machine learning.
   **[FILL IN programme, LinkedIn URL]**
-- **Pelayo Fernandez**, the human side: how people use the product and what
+- **Pelayo Fernández**, the human side: how people use the product and what
   makes it useful to them. **[FILL IN programme, LinkedIn URL]**
 
 YouAI started at the Accel AI Innovate hackathon in Amsterdam in September
@@ -397,7 +397,7 @@ do not lose their history.
 ### Funding secured (max 250 words)
 
 No. YouAI has not received any funding. It has been built so far with the
-founder's own time and no outside money. The current costs are close to zero:
+our own time and no outside money. The current costs are close to zero:
 the app runs on the user's device, and the cloud relay and website run on
 low-cost serverless hosting. **[FILL IN any own savings or grants if you
 want to mention them.]**
