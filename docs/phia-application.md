@@ -36,6 +36,7 @@ source of truth; this file keeps the drafts and the facts behind them.
   Research): https://www.emergenresearch.com/industry-report/wellness-apps-market
 - Health & Fitness apps, 2025: 3.96 billion installs, in-app purchase revenue
   USD 4.5 billion, up 13% (Sensor Tower, as reported in the same search).
+- Dutch sleep disturbance prevalence 32.1% (Epidemiology of Sleep and Sleep Disorders in The Netherlands, Sleep Medicine 2016): https://www.sciencedirect.com/science/article/abs/pii/S1389945716302362
 - Estimates differ because each firm defines the market differently (medical
   apps in or out). Treat them as order of magnitude.
 
@@ -55,10 +56,9 @@ Prices come from third-party comparison pages and may be out of date.
 
 ## 01 Profile
 
-**One-liner (suggested):** YouAI combines the health and lifestyle data you
-already track (sleep, activity, mood, calendar, weather) and tells you, in
-plain language, what actually makes your days better, while your data never
-leaves your phone.
+**One-liner (suggested):** YouAI finds out what is really behind your bad
+sleep and low energy by combining the data you already track (sleep, activity,
+mood, calendar, weather), and your health data never leaves your phone.
 
 **Sector (suggested):** Health / Well-being (digital health). **Industry:**
 Digital health and wellness software.
@@ -79,7 +79,9 @@ social channels, logo, consent boxes.
 
 ### Problem description (max 500 words)
 
-People who care about their health already track a lot: a watch or phone for
+About a third of Dutch adults report sleep disturbance (32.1% in a Dutch
+epidemiology review, Sleep Medicine 2016), and poor sleep and low energy are
+what most people want to fix first. They also track a lot: a watch or phone for
 sleep and steps, a calendar full of meetings, a mood note now and then, maybe
 music or work data. But each of those lives in its own app, and each app only
 sees its own slice. The questions people actually care about sit between the
@@ -106,7 +108,8 @@ This causes three concrete problems:
    change, and they have no way to test a change on themselves reliably. So
    well-being advice stays generic ("sleep eight hours") instead of personal.
 
-The result is that millions of people collect health data and then do little
+The founder lived this: tracking his own data in several apps and never
+getting an answer out of it. The result is that millions of people collect health data and then do little
 with it. Prevention and well-being only work when the advice fits the person.
 Generic advice does not, and personal advice needs the person's own combined
 data analysed in a way that is honest about uncertainty.
@@ -114,7 +117,7 @@ data analysed in a way that is honest about uncertainty.
 ### Offered solution (max 500 words)
 
 YouAI is a personal health-and-well-being analytics app for Android, iOS and
-the web. It brings the data a person already has into one timeline, finds the
+the web. We start with one problem: poor sleep and low energy. It brings the data a person already has into one timeline, finds the
 patterns between sources, answers questions in plain language, and helps the
 person test changes on themselves.
 
@@ -200,7 +203,9 @@ receiving their individual data.
 
 ### Team overview (max 250 words)
 
-**[FILL IN]** YouAI was started by Stijn Risseeuw, who designed and built the
+**[FILL IN]** YouAI was started by Stijn Risseeuw out of frustration with
+tracking apps: he tracked his own data for a long time and none of the apps
+could tell him why he felt the way he did. He designed and built the
 product end to end: a cross-platform app, the data pipeline and statistics, the
 AI integration and a small cloud relay, with automated tests and continuous
 integration from the start. **[FILL IN: background, education, relevant
@@ -272,6 +277,14 @@ person's life:
   the data is held in the cloud.
 - **Welltory:** focused on HRV and stress, not open cross-source questions.
 
+**Why now.** Three things changed: phones can now run serious analysis
+locally; language models make it possible to read any export file and answer
+questions in plain language; and the EU is tightening rules and expectations
+around health data (GDPR today, the European Health Data Space next), which
+makes cloud-free designs more attractive. Wearable data is also piling up
+unused. A counter-risk is "orthosomnia", anxiety caused by sleep tracking
+itself, so YouAI focuses on actions and experiments, not on scores.
+
 **Our position.** The gap is not "another tracker". It is the combination of
 three things nobody offers together: any data source, answers in plain
 language with honest uncertainty, and on-device privacy. Weaknesses we
@@ -281,16 +294,18 @@ privacy-first layer that works across ecosystems.
 
 ### Go-to-market strategy (max 300 words)
 
-**What we sell.** A personal health analytics app. The core is free: import,
-timeline, correlations and mood tracking, all on device. We earn from:
-1. **Premium features:** deeper analyses, more live sources, guided
-   experiments, reports to share with a doctor or coach.
-2. **AI usage:** users who do not bring their own key pay a subscription that
-   includes the AI compute, with a price near the category norm (Exist and
-   Bearable are about USD 7 a month). **[Decide the exact price after testing.]**
-3. **Organisation partnerships:** employers, insurers, care providers or
-   research groups that want to offer personalised well-being insight to
-   their members or participants without receiving individual data.
+**What we sell.** A personal health analytics app, starting with sleep and
+energy. The core is free: import, timeline, correlations and mood tracking,
+all on device. Our lead revenue stream is a **consumer subscription** of
+roughly EUR 5-7 a month (category norm: Exist and Bearable are about USD 7).
+It includes premium features (deeper analyses, more live sources, guided
+experiments, reports to share with a doctor or coach) and the AI compute, for
+users who do not bring their own key. **[Decide the exact price after
+testing.]**
+
+Later, as an option once we have users: partnerships with employers, insurers,
+care providers or research groups that want to offer personalised well-being
+insight to their members without receiving individual data.
 
 **Where and how.** The app is sold through the app stores and the web.
 Distribution starts with communities that already care about their data:
@@ -308,9 +323,9 @@ pattern they act on, and learn what they would pay for before fixing prices.
 
 ### Customers (max 300 words)
 
-**Who.** Our first customer is the "curious self-tracker": an adult who owns a
-phone and often a wearable, tracks sleep, activity or mood, and wants to know
-what actually affects how they feel. Second wave: people managing a long-term
+**Who.** Our first customer is the adult with poor sleep or low energy who
+already tracks something (a phone, a watch, a mood note) and wants to know what
+is actually causing it, not another score. Second wave: people managing a long-term
 condition or high stress who want evidence for conversations with a doctor or
 coach. Third: organisations (employers, insurers, care providers, researchers)
 that want to support well-being.
@@ -319,7 +334,10 @@ that want to support well-being.
 research or tested the app with external users. The product was built from our
 own need and from a review of competing apps. First step in this programme is
 to interview and test with 15-25 target users and see whether the patterns
-change their behaviour.
+change their behaviour. Planned validation (dates are a proposal, **[adjust]**):
+15 interviews and a first test group of 10 users in January 2027, success
+measured as the share who run at least one self-experiment and report a change.
+Pricing will be tested in the same group.
 
 **Gaining customers.** Free entry with no account, so there is little friction
 to try. Shareable findings (a user can show a pattern without exposing raw
