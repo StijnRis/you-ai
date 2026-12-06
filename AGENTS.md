@@ -5,15 +5,6 @@ with all data in on-device SQLite, a small Cloudflare Worker, and an Astro
 landing page. pnpm + turbo monorepo; everything is TypeScript. See README.md
 for the layout and how the pieces fit.
 
-## Hackathon mode
-
-We are in a hackathon. Speed over polish.
-
-- Work on one feature at a time. Do exactly what was asked — no extra scope,
-  refactors or nice-to-haves.
-- Keep it simple: the smallest change that works. No elaborate abstractions.
-- Keep responses short.
-
 ## Rules
 
 - **pnpm for everything** (`pnpm add`, `pnpm exec`, `pnpm dlx`). Never npm/npx.
