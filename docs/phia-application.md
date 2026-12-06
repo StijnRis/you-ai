@@ -58,7 +58,7 @@ Prices come from third-party comparison pages and may be out of date.
 
 **One-liner (suggested):** YouAI finds out what is really behind your bad
 sleep and low energy by combining the data you already track (sleep, activity,
-mood, calendar, weather), and your health data never leaves your phone.
+mood, calendar, weather), and your health data stays on your phone unless you choose otherwise.
 
 **Sector (suggested):** Health / Well-being (digital health). **Industry:**
 Digital health and wellness software.
@@ -147,8 +147,10 @@ evidence-backed change for a week or two, reminds the user to check in, and
 afterwards evaluates what actually moved. Personal advice becomes personal
 evidence.
 
-**6. Local-first by design.** All data lives in a database on the user's
-device. There is no account. The only server component is a small stateless
+**6. Privacy first, local by default.** All data lives in a database on the
+user's device and no account is needed. Accounts and sync between devices are
+planned for later, and will be strictly opt-in: privacy remains the default
+and users choose if their data leaves the device. The only server component is a small stateless
 relay for the things a phone cannot do alone (passing AI calls, finishing an
 OAuth sign-in, fetching calendars for the web build). The AI runs with the
 user's own key today, so the user chooses the provider and the data sent for
@@ -162,8 +164,9 @@ the first thing we want to do next.
 
 - **Cross-source by default:** sleep, activity, mood, calendar, weather and
   more in one timeline, with lagged correlations, not one app's view.
-- **Private by architecture:** data stays on the device, no account, so
-  sensitive health data is never in our database.
+- **Privacy first:** data stays on the device by default, no account needed.
+  Later sync is opt-in, so health data is only ever in the cloud if the user
+  chooses.
 - **Any export works:** an AI figures out an unknown file format once, then
   remembers it, so users are not limited to a list of supported integrations.
 - **Answers, not dashboards:** plain-language questions answered with the
@@ -246,8 +249,8 @@ estimates put the global mHealth apps market at roughly USD 40-44 billion in
 narrower wellness apps segment is estimated at about USD 8.65 billion in 2025,
 growing 15% a year. Health & Fitness apps were installed 3.96 billion times in
 2025 and in-app purchase revenue grew 13% to USD 4.5 billion (Sensor Tower).
-These figures come from different research firms with different definitions,
-so we treat them as an order of magnitude, not a precise number.
+These come from different firms with different definitions, so they are an
+order of magnitude only.
 
 **Addressable part.** We do not address the whole mHealth market: most of it is
 clinical, provider or medical software. Our serviceable market is people who
@@ -287,10 +290,9 @@ itself, so YouAI focuses on actions and experiments, not on scores.
 
 **Our position.** The gap is not "another tracker". It is the combination of
 three things nobody offers together: any data source, answers in plain
-language with honest uncertainty, and on-device privacy. Weaknesses we
-acknowledge: the market is crowded, switching habits are hard, and large
-platforms could add similar features. Our response is to be the independent,
-privacy-first layer that works across ecosystems.
+language with honest uncertainty, and on-device privacy. We acknowledge the market is
+crowded and large platforms could copy features; our response is to be the
+independent, privacy-first layer across ecosystems.
 
 ### Go-to-market strategy (max 300 words)
 
@@ -314,8 +316,8 @@ people tracking symptoms. We will use content built on the app's own
 findings, and partnerships with coaches, clinics and researchers who can
 recommend it.
 
-**Pricing logic.** Free tier to earn trust (the data never leaves the device,
-so there is no cost to hold users), paid tier where we carry real cost (AI)
+**Pricing logic.** Free tier to earn trust (data stays on the device by
+default, so there is no cost to hold users), paid tier where we carry real cost (AI)
 or deliver extra value. Partnerships are priced per seat or per programme.
 
 **Next steps.** Test with a first group of users, measure whether they find a
@@ -339,7 +341,7 @@ change their behaviour. Planned validation (dates are a proposal, **[adjust]**):
 measured as the share who run at least one self-experiment and report a change.
 Pricing will be tested in the same group.
 
-**Gaining customers.** Free entry with no account, so there is little friction
+**Gaining customers.** Free entry with no account (accounts and sync come later, opt-in), so there is little friction
 to try. Shareable findings (a user can show a pattern without exposing raw
 data), communities of trackers, and referrals from coaches and clinics.
 
